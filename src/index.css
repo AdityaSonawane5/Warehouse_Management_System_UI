@@ -1,0 +1,130 @@
+.wms-grid-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.wms-grid-board {
+  display: grid;
+  grid-template-columns: 28px repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  min-width: 310px;
+}
+
+.wms-grid-col-header {
+  text-align: center;
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: #475569;
+  padding-bottom: 2px;
+}
+
+.wms-grid-row-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: #475569;
+}
+
+.wms-cell {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: stretch;
+  min-height: 78px;
+  padding: 8px;
+  border-radius: 10px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  text-align: left;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, border-color 0.12s ease;
+  background: #ffffff;
+}
+
+.wms-cell:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(15, 23, 42, 0.08);
+}
+
+.wms-cell:focus-visible {
+  outline: 3px solid #4f46e5;
+  outline-offset: 2px;
+}
+
+.wms-cell--transfer {
+  background: #eef2ff;
+  border-color: #4f46e5;
+  border-style: dashed;
+  color: #1e1b4b;
+}
+
+.wms-cell--free {
+  background: #ecfdf5;
+  border-color: #16a34a;
+  color: #064e3b;
+}
+
+.wms-cell--occupied {
+  background: #fef2f2;
+  border-color: #dc2626;
+  color: #7f1d1d;
+}
+
+.wms-cell--selected {
+  box-shadow: 0 0 0 3px #1e293b;
+}
+
+.wms-cell-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+}
+
+.wms-cell-code {
+  font-weight: 800;
+  font-size: 0.9rem;
+  line-height: 1.1;
+}
+
+.wms-cell-badge {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.wms-cell-sub {
+  font-size: 0.72rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-top: 6px;
+}
+
+@media (max-width: 520px) {
+  .wms-grid-board {
+    grid-template-columns: 20px repeat(5, minmax(0, 1fr));
+    gap: 5px;
+  }
+
+  .wms-cell {
+    min-height: 66px;
+    padding: 5px;
+    border-radius: 8px;
+  }
+
+  .wms-cell-code {
+    font-size: 0.78rem;
+  }
+
+  .wms-cell-badge {
+    font-size: 0.56rem;
+  }
+
+  .wms-cell-sub {
+    font-size: 0.64rem;
+  }
+}
