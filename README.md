@@ -4,11 +4,11 @@ Full-stack 5×5 Shuttle Warehouse Management System built with React, TypeScript
 
 ## Repositories & Hosted Links
 
-- **UI Repository**: `<your-public-github-ui-repo-url>`
-- **API Repository & Setup README**: `<your-public-github-api-repo-url>` (see [`wms-api/README.md`](../wms-api/README.md) in the API repository root)
-- **Hosted UI URL**: `<your-hosted-ui-url>`
-- **Hosted Browser Login URL**: `<your-hosted-ui-url>/login`
-- **Hosted API URL**: `<your-hosted-api-url>`
+- **UI Repository**: https://github.com/AdityaSonawane5/Warehouse_Management_System_UI
+- **API Repository & Setup README**: https://github.com/AdityaSonawane5/Warehouse_Management_System (see [API Setup README](https://github.com/AdityaSonawane5/Warehouse_Management_System/blob/e9ff3a79f13fead13741fb14157915fef9028806/README.md))
+- **Hosted UI URL**: https://warehouse-management-system-ui.vercel.app
+- **Hosted Browser Login URL**: https://warehouse-management-system-ui.vercel.app/login
+- **Hosted API URL**: https://warehouse-management-system-1-4x1w.onrender.com
 
 > See [DESIGN.md](./DESIGN.md) for architecture, engineering decisions, permissions, and historical chart semantics, and [AI_USAGE.md](./AI_USAGE.md) for AI tooling and verification details.
 
